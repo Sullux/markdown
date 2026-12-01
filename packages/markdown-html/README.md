@@ -16,13 +16,27 @@ Key capabilities include pluggable code block renderers for diagrams (such as Me
 
 ## Quick Start
 
-### Installation
+### Start With My Agent
+
+Copy and paste this prompt to your AI coding agent:
+
+```text
+Install the @sullux/markdown-html library and its agent skill in this project:
+1. Install the package with the project's package manager (e.g. `yarn add @sullux/markdown-html` or `npm install @sullux/markdown-html`).
+2. Install the skill with `npx skills add Sullux/markdown --skill markdown-html -y` (or read `node_modules/@sullux/markdown-html/skills/markdown-html/SKILL.md`).
+
+Load the `markdown-html` skill, then ask me what I would like to build.
+```
+
+### Start By Hand
+
+#### Installation
 
 ```bash
 yarn add @sullux/markdown-html
 ```
 
-### Usage
+#### Usage
 
 ```javascript
 const { markdownToHtml, htmlToMarkdown } = require('@sullux/markdown-html')

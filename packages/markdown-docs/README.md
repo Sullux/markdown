@@ -16,7 +16,21 @@ It features automatic `SUMMARY.md` navigation hierarchy parsing, embedded client
 
 ## Quick Start
 
-### Installation
+### Start With My Agent
+
+Copy and paste this prompt to your AI coding agent:
+
+```text
+Install the @sullux/markdown-docs tool and its agent skill in this project:
+1. Install the package with the project's package manager (e.g. `yarn add -D @sullux/markdown-docs` or `npm install -D @sullux/markdown-docs`).
+2. Install the skill with `npx skills add Sullux/markdown --skill markdown-docs -y` (or read `node_modules/@sullux/markdown-docs/skills/markdown-docs/SKILL.md`).
+
+Load the `markdown-docs` skill, then ask me what documentation site I would like to build.
+```
+
+### Start By Hand
+
+#### Installation
 
 ```bash
 yarn add @sullux/markdown-docs
@@ -24,14 +38,14 @@ yarn add @sullux/markdown-docs
 yarn global add @sullux/markdown-docs
 ```
 
-### Usage (CLI)
+#### Usage (CLI)
 
 ```bash
 # Generate static HTML site from a docs directory
 markdown-docs -i ./docs -o ./_site -t "Project Documentation"
 ```
 
-### Usage (Programmatic)
+#### Usage (Programmatic)
 
 ```javascript
 const { generateSite } = require('@sullux/markdown-docs')

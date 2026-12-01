@@ -2,7 +2,23 @@
 
 Get started with `@sullux/markdown-compiler` in your Node.js or JavaScript project.
 
-## Installation
+## Start With My Agent
+
+Copy and paste this prompt to your AI coding agent to install `@sullux/markdown-compiler` along with its skill and get started immediately:
+
+```text
+Install the @sullux/markdown-compiler library and its agent skill in this project:
+1. Install the package with the project's package manager (e.g. `yarn add @sullux/markdown-compiler` or `npm install @sullux/markdown-compiler`).
+2. Install the skill with `npx skills add Sullux/markdown --skill markdown-compiler -y` (or read `node_modules/@sullux/markdown-compiler/skills/markdown-compiler/SKILL.md`).
+
+Load the `markdown-compiler` skill, then ask me what I would like to build.
+```
+
+---
+
+## Start By Hand
+
+### Installation
 
 Install the package via Yarn or NPM:
 
@@ -16,9 +32,9 @@ Or using NPM:
 npm install @sullux/markdown-compiler
 ```
 
-## Basic Usage
+### Basic Usage
 
-### Parsing Markdown to an AST
+#### Parsing Markdown to an AST
 
 ```javascript
 const { parse } = require('@sullux/markdown-compiler')
@@ -44,7 +60,7 @@ console.log(ast.blocks[0])
 // { type: 'header', level: 1, children: [ { type: 'text', value: 'Hello World' } ] }
 ```
 
-### Stringifying an AST to Markdown
+#### Stringifying an AST to Markdown
 
 ```javascript
 const { stringify, Node } = require('@sullux/markdown-compiler')

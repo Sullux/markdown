@@ -16,13 +16,27 @@ It features symmetric round-trip conversion between Markdown text and a clean, t
 
 ## Quick Start
 
-### Installation
+### Start With My Agent
+
+Copy and paste this prompt to your AI coding agent:
+
+```text
+Install the @sullux/markdown-compiler library and its agent skill in this project:
+1. Install the package with the project's package manager (e.g. `yarn add @sullux/markdown-compiler` or `npm install @sullux/markdown-compiler`).
+2. Install the skill with `npx skills add Sullux/markdown --skill markdown-compiler -y` (or read `node_modules/@sullux/markdown-compiler/skills/markdown-compiler/SKILL.md`).
+
+Load the `markdown-compiler` skill, then ask me what I would like to build.
+```
+
+### Start By Hand
+
+#### Installation
 
 ```bash
 yarn add @sullux/markdown-compiler
 ```
 
-### Usage
+#### Usage
 
 ```javascript
 const { parse, stringify, Node } = require('@sullux/markdown-compiler')

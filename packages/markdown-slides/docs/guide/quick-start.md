@@ -2,7 +2,23 @@
 
 Get started with `@sullux/markdown-slides` in your project.
 
-## Installation
+## Start With My Agent
+
+Copy and paste this prompt to your AI coding agent to install `@sullux/markdown-slides` along with its skill and get started immediately:
+
+```text
+Install the @sullux/markdown-slides tool and its agent skill in this project:
+1. Install the package with the project's package manager (e.g. `yarn add -D @sullux/markdown-slides` or `npm install -D @sullux/markdown-slides`).
+2. Install the skill with `npx skills add Sullux/markdown --skill markdown-slides -y` (or read `node_modules/@sullux/markdown-slides/skills/markdown-slides/SKILL.md`).
+
+Load the `markdown-slides` skill, then ask me what presentation deck I would like to build.
+```
+
+---
+
+## Start By Hand
+
+### Installation
 
 Install the package via Yarn or NPM:
 
@@ -16,9 +32,9 @@ Or install globally to use the CLI anywhere:
 yarn global add @sullux/markdown-slides
 ```
 
-## Basic Usage
+### Basic Usage
 
-### 1. Create a Slide Deck Directory
+#### 1. Create a Slide Deck Directory
 
 Create a folder for your slides containing a `slides.yaml` and some Markdown slides:
 
@@ -29,7 +45,7 @@ my-presentation/
 └── 02-architecture.md
 ```
 
-### 2. Configure `slides.yaml`
+#### 2. Configure `slides.yaml`
 
 ```yaml
 title: "Quarterly Review"
@@ -41,7 +57,7 @@ slides:
   - 02-architecture.md
 ```
 
-### 3. Write Slide Content
+#### 3. Write Slide Content
 
 In `01-intro.md`:
 
@@ -71,7 +87,7 @@ In `02-architecture.md`:
 * Stepped transitions
 ```
 
-### 4. Build the Presentation
+#### 4. Build the Presentation
 
 Run the `markdown-slides` command:
 
@@ -81,7 +97,7 @@ markdown-slides -i ./my-presentation -o ./dist
 
 Open `./dist/index.html` in your browser to begin presenting!
 
-## Presentation Controls
+### Presentation Controls
 
 The presentation shell supports full keyboard navigation out of the box:
 
@@ -94,7 +110,7 @@ The presentation shell supports full keyboard navigation out of the box:
 | **Toggle Fullscreen** | `F` |
 | **Toggle Speaker Notes** | `S` (or `Esc` to close) |
 
-## Discovering Templates
+### Discovering Templates
 
 To list all available slide templates directly from the CLI:
 

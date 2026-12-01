@@ -10,6 +10,8 @@ Designed for low cognitive load and strict auditability, the Sullux Markdown Sui
 
 🌐 **Official Website:** [https://sullux.com/projects/markdown](https://sullux.com/projects/markdown)
 
+🤖 **Agent Skills:** Install all skills with `npx skills add Sullux/markdown` (or add `--skill <name>` for a single package).
+
 ---
 
 ## Projects Index
@@ -22,13 +24,25 @@ It features symmetric round-trip conversion between Markdown text and a clean, t
 
 #### Quick Start
 
-##### Installation
+##### Start With My Agent
+
+```text
+Install the @sullux/markdown-compiler library and its agent skill in this project:
+1. Install the package with the project's package manager (e.g. `yarn add @sullux/markdown-compiler` or `npm install @sullux/markdown-compiler`).
+2. Install the skill with `npx skills add Sullux/markdown --skill markdown-compiler -y` (or read `node_modules/@sullux/markdown-compiler/skills/markdown-compiler/SKILL.md`).
+
+Load the `markdown-compiler` skill, then ask me what I would like to build.
+```
+
+##### Start By Hand
+
+###### Installation
 
 ```bash
 yarn add @sullux/markdown-compiler
 ```
 
-##### Usage
+###### Usage
 
 ```javascript
 const { parse, stringify, Node } = require('@sullux/markdown-compiler')
@@ -62,13 +76,25 @@ Key capabilities include pluggable code block renderers for diagrams (such as Me
 
 #### Quick Start
 
-##### Installation
+##### Start With My Agent
+
+```text
+Install the @sullux/markdown-html library and its agent skill in this project:
+1. Install the package with the project's package manager (e.g. `yarn add @sullux/markdown-html` or `npm install @sullux/markdown-html`).
+2. Install the skill with `npx skills add Sullux/markdown --skill markdown-html -y` (or read `node_modules/@sullux/markdown-html/skills/markdown-html/SKILL.md`).
+
+Load the `markdown-html` skill, then ask me what I would like to build.
+```
+
+##### Start By Hand
+
+###### Installation
 
 ```bash
 yarn add @sullux/markdown-html
 ```
 
-##### Usage
+###### Usage
 
 ```javascript
 const { markdownToHtml, htmlToMarkdown } = require('@sullux/markdown-html')
@@ -96,7 +122,19 @@ It features automatic `SUMMARY.md` navigation hierarchy parsing, embedded client
 
 #### Quick Start
 
-##### Installation
+##### Start With My Agent
+
+```text
+Install the @sullux/markdown-docs tool and its agent skill in this project:
+1. Install the package with the project's package manager (e.g. `yarn add -D @sullux/markdown-docs` or `npm install -D @sullux/markdown-docs`).
+2. Install the skill with `npx skills add Sullux/markdown --skill markdown-docs -y` (or read `node_modules/@sullux/markdown-docs/skills/markdown-docs/SKILL.md`).
+
+Load the `markdown-docs` skill, then ask me what documentation site I would like to build.
+```
+
+##### Start By Hand
+
+###### Installation
 
 ```bash
 yarn add @sullux/markdown-docs
@@ -104,14 +142,14 @@ yarn add @sullux/markdown-docs
 yarn global add @sullux/markdown-docs
 ```
 
-##### Usage (CLI)
+###### Usage (CLI)
 
 ```bash
 # Generate static HTML site from a docs directory
 markdown-docs -i ./docs -o ./_site -t "Project Documentation"
 ```
 
-##### Usage (Programmatic)
+###### Usage (Programmatic)
 
 ```javascript
 const { generateSite } = require('@sullux/markdown-docs')
@@ -137,7 +175,19 @@ It features composable slide templates, intuitive partition-based layouts, stepp
 
 #### Quick Start
 
-##### Installation
+##### Start With My Agent
+
+```text
+Install the @sullux/markdown-slides tool and its agent skill in this project:
+1. Install the package with the project's package manager (e.g. `yarn add -D @sullux/markdown-slides` or `npm install -D @sullux/markdown-slides`).
+2. Install the skill with `npx skills add Sullux/markdown --skill markdown-slides -y` (or read `node_modules/@sullux/markdown-slides/skills/markdown-slides/SKILL.md`).
+
+Load the `markdown-slides` skill, then ask me what presentation deck I would like to build.
+```
+
+##### Start By Hand
+
+###### Installation
 
 ```bash
 yarn add @sullux/markdown-slides
@@ -145,14 +195,14 @@ yarn add @sullux/markdown-slides
 yarn global add @sullux/markdown-slides
 ```
 
-##### Usage (CLI)
+###### Usage (CLI)
 
 ```bash
 # Generate static presentation from a slides directory
 markdown-slides -i ./slides -o ./_slides -t "Quarterly Architecture Review"
 ```
 
-##### Usage (Programmatic)
+###### Usage (Programmatic)
 
 ```javascript
 const { buildDeck } = require('@sullux/markdown-slides')

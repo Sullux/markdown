@@ -1,0 +1,8 @@
+{
+  "paths": [
+    "./packages/markdown-compiler/skills",
+    "./packages/markdown-html/skills",
+    "./packages/markdown-docs/skills",
+    "./packages/markdown-slides/skills"
+  ]
+}

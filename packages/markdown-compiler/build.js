@@ -7,6 +7,7 @@ const copyRecursiveSync = (src, dest) => {
   if (stats.isDirectory()) {
     if (!fs.existsSync(dest)) fs.mkdirSync(dest, { recursive: true })
     for (const child of fs.readdirSync(src)) {
+      if (child === '_site' || child === '_slides') continue
       copyRecursiveSync(path.join(src, child), path.join(dest, child))
     }
   } else if (!src.endsWith('.test.js')) {
@@ -47,6 +48,8 @@ const deploy = () => {
   fs.mkdirSync(deployDir, { recursive: true })
 
   copyRecursiveSync(path.join(root, 'lib'), path.join(deployDir, 'lib'))
+  copyRecursiveSync(path.join(root, 'docs'), path.join(deployDir, 'docs'))
+  copyRecursiveSync(path.join(root, 'skills'), path.join(deployDir, 'skills'))
 
   const rootFiles = ['README.md', 'index.js', 'LICENSE']
   for (const file of rootFiles) {
